@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    text-align: center;
+    /* justify-content: center; */
+    /* justify-content: flex-start; */
+    /* justify-content: flex-end; */
+    justify-content:space-around;
+    
+    background-image: url(../images/love.jpg);
+    background-size: cover;
+
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    
+}
+
+.box1 {
+    background-color: pink;
+}
+
+.box1:hover {
+    background-color: red;
+}
+
+.box2 {
+    background-color: aqua;
+}
+
+.box3 {
+    background-color: blueviolet;
+}
+
+.box4 {
+    background-color: chartreuse;
+}
