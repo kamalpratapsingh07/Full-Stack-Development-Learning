@@ -1,0 +1,21 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.login {
+    height: 250px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: pink;
+}
+
+.login button {
+    padding: 10px 20px;
+    border-radius: 10px;
+
+}
