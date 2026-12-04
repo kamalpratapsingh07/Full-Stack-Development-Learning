@@ -1,0 +1,18 @@
+fieldset {
+  width: 500px;
+  height: 420px;
+  margin: 0 auto;
+}
+
+.form-fields {
+  width: 320px;
+  margin: 0 auto;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 90px 220px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
