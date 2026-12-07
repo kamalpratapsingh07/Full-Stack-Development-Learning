@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* gap: 20px; */
+    /* background-color: hotpink; */
+}
+
+.intro {
+    border: 1px solid black;
+    width: 600px;
+    height: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1)
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    display: inline;
+    gap: 10px;
+    align-items: center;
+}
+
+.social-links a:hover {
+    color: red;
+}
+
+.intro h2:hover {
+    color: hotpink;
+}
