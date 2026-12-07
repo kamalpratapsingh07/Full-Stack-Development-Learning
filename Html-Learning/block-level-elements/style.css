@@ -1,0 +1,62 @@
+
+
+p {
+    background-color:chartreuse;
+}
+
+h1 {
+    background-color: hotpink;
+}
+
+/*  */
+
+nav a {
+    
+    text-decoration: none;
+    gap: 10px;
+    padding: 10px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: hotpink;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+nav ul {
+    /* display: flex; */
+    gap: 10px;
+    text-decoration: none;
+    
+}
+
+h2 {
+    background-color: cornflowerblue;
+}
+
+.names {
+    background-color: hotpink;
+    padding: 15px;
+    border-radius: 10px;
+}
+div {
+    background-color: aqua;
+}
+
+.Tanya {
+    background-color: aquamarine;
+}
+
+.Shivani {
+    background-color: blueviolet;
+}
+.Priya {
+    background-color: chartreuse;
+}
+
+.Aradhya {
+    background-color: cornflowerblue;
+}
