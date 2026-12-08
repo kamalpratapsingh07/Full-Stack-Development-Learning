@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+   
+    <div class="container">
+        <p>I'm thinking of a number between  0 to 100. Can you guess it?</p>
+        <form>
+            <div class="controls">
+            <input type="number" class="userInput" min="0" max="100" placeholder="Enter the number">
+            <small class="input-help">Enter a number between 0 to 100</small>
+        <div class="button-group">
+            <button type="submit" class="first-submit">Submit Guess</button>
+            <button type="submit" disabled class="second-submit">Game over</button>
+        </div>
+        </div>
+        </form>
+        <p class="result"></p>
+        <p class="all-guesses"></p>
+    </div>
+</body>
+</html>
