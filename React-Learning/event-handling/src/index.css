@@ -1,0 +1,49 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 600px;
+    padding: 40px;
+    border: 1px solid black;
+    background-color: hotpink;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.form-group label {
+    text-align: right;
+    font-size: 18px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+form button {
+    align-self: center;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
