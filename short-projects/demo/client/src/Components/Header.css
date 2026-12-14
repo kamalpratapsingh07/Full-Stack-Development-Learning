@@ -1,0 +1,41 @@
+.header-container {
+    width: 100%;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 10px;
+    height: 60px;
+
+    border-bottom: 1px solid #ccc;
+}
+
+.main-header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-actions button {
+    border: none;
+    background: transparent;
+    color: #087bea;
+    cursor: pointer;
+}
+
+.header-actions svg {
+    width: 23px;
+    height: 23px;
+}
+
+.header-actions button:hover {
+    color: #0056b3;
+}
