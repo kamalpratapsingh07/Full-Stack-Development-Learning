@@ -23,8 +23,32 @@
 //     }
 // }
 
-let sum = 0;
+// method - 1
+// console.time()
 
-for(let i =1; i<=10; i++) {
-    console.log(sum += i)
-}
+// const  num = 2000000
+// let sum1 = 0;
+
+// for(let i = 0; i<=num; i++) {
+//     sum1 = sum1 + i
+// }
+
+// console.log(sum1)
+
+// console.timeEnd()
+
+// method -2
+// console.time()
+// const n = 2000000000000000000;
+// let sum = (n * (n + 1)) / 2
+
+// console.log(sum)
+// console.timeEnd()
+
+// let num = 10;
+
+// for(let i=0; i<=num; i++) {
+//     if(num % 2 === 0) {
+//         console.log(num)
+//     }
+// }
