@@ -7,36 +7,41 @@
 
 //print event numbers
 
-// let number = 10;
+let number = 10;
 
-// if(number % 2 === 0) {
-//     console.log('Event Numbers')
-// }else {
-//     console.log('Odd numbers')
-// }
+if(number % 2 === 0) {
+    console.log('Event Numbers')
+}else {
+    console.log('Odd numbers')
+}
 
 
-// let students = 47;
-// let group_num = 6;
-// const complete_group = students % group_num; 
-// console.log(complete_group)  // ans 5;
+{
+    let students = 47;
+    let group_num = 6;
+    const complete_group = students % group_num; 
+    console.log(complete_group)  // ans 5;
 
-// let students = 47;
-// let group_num = 6;
+    let students = 47;
+    let group_num = 6;
+
+}
 
 // // Calculate complete groups
 // const complete_group = Math.floor(students / group_num);
 
 // // Calculate remaining students
-// const remaining_students = students % group_num;
+{
+    const remaining_students = students % group_num;
 
-// console.log("Complete groups:", complete_group); 
-// console.log("Remaining students:", remaining_students);
+    console.log("Complete groups:", complete_group); 
+    console.log("Remaining students:", remaining_students);
 
-// exponentation operator in javascript
+    // exponentation operator in javascript
 
-// console.log(2 ** 5)
+    console.log(2 ** 5)
 
+}
 // increment operator 
 
 let number = 10;
